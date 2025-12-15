@@ -1,0 +1,86 @@
+.footer {
+    margin-top: 120px;
+    background-image: url(../img/footerbg.png);
+    background-position: bottom center;
+    background-size: cover;
+    @include xl {
+        margin-top: 50px;
+    }
+    @include lg {
+        margin-top: 0;
+    }
+    @include md {
+        margin-top: 10px;
+    }
+    @include sm {
+        margin-top: 0;
+        padding-top: 20px;
+    }
+    &-shape {
+        margin-bottom: -2px;
+    }
+    &-content {
+        & h2 {
+            @include font-130;
+            letter-spacing: 6%;
+            margin-bottom: 10px;
+        }
+        & p {
+            letter-spacing: 2%;
+            @include font-22;
+            color: $white;
+            @include sm {
+                font-size: 16px;
+            }
+        }
+        .btns {
+            margin-top: 44px;
+            gap: 25px;
+            padding-bottom: 300px;
+            .shap {
+                cursor: pointer;
+                .shap-img {
+                    width: 175px;
+                    height: auto;
+                    img {
+                        object-fit: contain
+                    }
+                }
+                .btn3 {
+                    width: 205px;
+                }
+                a {
+                    font-size: 18px;
+                    letter-spacing: 6%;
+                    line-height: 120%;
+                    color: $white;
+                    left: 46px;
+                    top: 31%;
+                }
+            }
+        }
+        .footerimg {
+            width: 288px;
+            height: 228px;
+            bottom: 0%;
+            left: 50%;
+            transform: translateX(-50%);
+            img {
+                height: 100%;
+                width: 100%;
+                object-fit: contain;
+            }
+        }
+    }
+}
+
+.comman-topshap {
+    // position: absolute;
+    // z-index: 5;
+    // bottom: 100%;
+    width: 100%;
+    height: 210px;
+    img {
+        object-fit: contain
+    }
+}

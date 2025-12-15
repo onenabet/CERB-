@@ -1,0 +1,73 @@
+.banner {
+    min-height: 1400px;
+    padding-top: 240px;
+    background-image: url(../img/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    @include xxl {
+        min-height: 1160px;
+        padding-top: 200px;
+    }
+    @include xl {
+        min-height: 1030px;
+        padding-top: 200px;
+    }
+    @include lg {
+        padding-top: 150px;
+        min-height: 750px;
+    }
+    @include md {
+        padding-top: 130px;
+        min-height: 620px;
+    }
+    @include sm {
+        min-height: 360px;
+        padding-top: 120px;
+    }
+    &-content {
+        & h1 {
+            color: $white;
+            text-shadow: 12px 7px 0px #000;
+            -webkit-text-stroke-width: 8px;
+            -webkit-text-stroke-color: #FE9E01;
+            font-size: 300px;
+            font-weight: 400;
+            line-height: 120%;
+            letter-spacing: 18px;
+            @include xl {
+                font-size: 250px;
+            }
+            @include lg {
+                font-size: 180px;
+                letter-spacing: 8px;
+            }
+            @include md {
+                text-shadow: 8px 5px 0px #000;
+                -webkit-text-stroke-width: 6px;
+                font-size: 160px;
+                letter-spacing: 6px;
+            }
+            @include sm {
+                text-shadow: 5px 4px 0px #000;
+                -webkit-text-stroke-width: 4px;
+                font-size: 70px;
+                letter-spacing: 4px;
+            }
+        }
+    }
+    &-img {
+        width: 100%;
+        @include xxl {
+            width: 76%;
+        }
+        @include xl {
+            width: 76%;
+        }
+        @include lg {
+            width: 70%;
+        }
+        @include mmd {
+            width: 70%;
+        }
+    }
+}

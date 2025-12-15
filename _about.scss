@@ -1,0 +1,71 @@
+.about {
+    background-color: #CE0C0E;
+    padding-bottom: 130px;
+    // padding: 120px 0;
+    // @include md {
+    //     padding: 77px 0;
+    // }
+    // @include sm {
+    //     padding: 61px 0;
+    // }
+    @include md {
+        padding-bottom: 100px;
+    }
+    @include sm {
+        padding-bottom: 80px;
+    }
+    &-content {
+        background-image: url("../img/aboutshap.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        padding: 70px 115px;
+        background-size: 100% 100%;
+        @include xxl {
+            padding: 70px 90px;
+        }
+        @include xl {
+            padding: 50px 70px;
+        }
+        @include lg {
+            padding: 38px 83px;
+        }
+        @include md {
+            padding: 38px 38px;
+        }
+        @include sm {
+            padding: 38px 16px;
+        }
+        h2 {
+            @include font-130;
+            letter-spacing: 6%;
+            margin-bottom: 30px;
+            @include lg {
+                margin-bottom: 10px;
+            }
+            @include sm {
+                margin-bottom: 12px;
+                font-size: 40px;
+            }
+        }
+        p {
+            @include font-26;
+            letter-spacing: 2%;
+            color: $white;
+            @include xxl {
+                font-size: 23px;
+            }
+            @include xl {
+                font-size: 20px;
+            }
+            @include lg {
+                font-size: 18px;
+            }
+            @include md {
+                font-size: 16px;
+            }
+            @include sm {
+                font-size: 12px;
+            }
+        }
+    }
+}
